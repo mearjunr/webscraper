@@ -1,0 +1,4 @@
+node_modules/
+results_*.csv
+results_*.json
+results_*.xlsx
